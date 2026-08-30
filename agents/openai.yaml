@@ -1,0 +1,4 @@
+interface:
+  display_name: "完整源码逆向工程"
+  short_description: "全量源码逆向及双模式单功能细粒度分析"
+  default_prompt: "Use $reverse-new to select Chinese or English output, then create either a full business-and-technical function drilldown or an implementation-independent requirements specification with ASCII prototypes and database traceability."

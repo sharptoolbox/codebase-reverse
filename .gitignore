@@ -1,0 +1,29 @@
+# PowerShell
+*.ps1xml
+*.pssc
+*_TestResults.xml
+
+# Python (if used alongside this skill)
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Node / frontend output (if reverse output includes generated docs sites)
+node_modules/
+dist/
+build/
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local validation / working outputs (do not commit reversed artifacts)
+validation-report.md
+docs/meta-model/
+PROGRESS.md
+meta-index.md
+*.local.md
